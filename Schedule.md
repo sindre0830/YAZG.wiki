@@ -3,6 +3,8 @@
 ## Tuesday 8:15AM - 10:00AM
 Meeting in person at campus - SCRUM review/plan, discussing design decision and progress, documentation/reports etc.
 
+Preliminary meeting room: S213
+
 ## Friday 8:00AM - 10:00AM
 Meeting online, coding.
 
