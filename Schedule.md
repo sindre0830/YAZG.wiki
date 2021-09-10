@@ -6,7 +6,7 @@ Meeting in person at campus - SCRUM review/plan, discussing design decision and 
 ## Friday 8:00AM - 10:00AM
 Meeting online, coding.
 
-##Friday 12:15AM - 13:00AM
+## Friday 12:15AM - 13:00AM
 Potential meeting if needed to discuss lecture/leftover discussion from previous meeting.
 
 
