@@ -6,3 +6,5 @@ Welcome to the YAZG wiki!
 [[Schedule]]
 
 [[Contract]]
+
+[[Final report]]
