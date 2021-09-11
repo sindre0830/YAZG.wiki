@@ -6,6 +6,8 @@ Coordination of work will be done primarily during weekly meetings. In special s
 ## Meetings
 The group meets twice a week - for details, see [[Schedule]]
 
+Tuesday meetings are focused on project management. Friday meetings are focused on coding.
+
 If a team-member has low attendance (say 50% or less) over several weeks, we have a group discussion about it. If this does not improve, we will contact those responsible for the course to try and mediate or find a solution.
 
 ## Individual work
