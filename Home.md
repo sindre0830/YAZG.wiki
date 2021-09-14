@@ -7,4 +7,6 @@ Welcome to the YAZG wiki!
 
 [[Contract]]
 
+[[MVP]]
+
 [[Final report]]
