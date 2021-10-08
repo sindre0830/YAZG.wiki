@@ -1,0 +1,1 @@
+When creating the Canvaslayer and the progressbar for the boss. I added the canvaslayer to the boss scene first. The bar was stuck to the middle of the screen, and not following the camera. I changed some parts of the code and ignorant of what I was doing it suddently worked... #ifitworksitworks
