@@ -9,4 +9,6 @@ Welcome to the YAZG wiki!
 
 [[MVP]]
 
+[[Notes]]
+
 [[Final report]]
